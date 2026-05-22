@@ -1,0 +1,9 @@
+data:
+  data_dir: data/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData
+  batch_size: 1
+  num_workers: 4
+  roi_size: [128, 128, 128]
+  use_cache: True
+
+model:
+  checkpoint_path: checkpoints/best_model_epoch_4.pth

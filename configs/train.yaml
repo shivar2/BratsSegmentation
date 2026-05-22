@@ -1,0 +1,28 @@
+data:
+  data_dir: data/BraTS2020_TrainingData/MICCAI_BraTS2020_TrainingData
+  val_ratio: 0.2
+  batch_size: 1
+  val_batch_size: 1
+  num_workers: 4
+  roi_size: [128, 128, 128] # [96,96,96]
+  use_cache: True
+
+model:
+  init_filters: 32
+  dropout_prob: 0.2
+
+optimizer:
+  learning_rate: 1.0e-4
+  weight_decay: 1.0e-5
+
+criterion:
+  smoothen_numerator: 0
+  smoothen_denominator: 1.0e-5
+  squared_prediction: True
+  target_onehot: False
+  apply_sigmoid: True
+
+training:
+  n_epochs: 10
+  log_file: logs/3d_segmentation_20epochs.json
+  checkpoint_path: checkpoints\model_epoch_10.pth

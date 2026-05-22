@@ -1,0 +1,6 @@
+data:
+  data_dir: data/BraTS2020_ValidationData/MICCAI_BraTS2020_ValidationData/BraTS20_Validation_001
+  roi_size: [128, 128, 128]
+
+model:
+  checkpoint_path: checkpoints/best_model_epoch_4.pth
